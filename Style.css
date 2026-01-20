@@ -1,0 +1,276 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.nav2{
+    display: flex;
+}
+nav{
+    font-size: xx-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: gray;
+    display: flex;
+    justify-content: space-between;
+}
+input{
+    border: solid 1px;
+}
+.but1{
+    border-radius: 15px;
+    padding: 10px;
+    background-color: gray;
+}
+.but1:hover{
+    background-color: aliceblue;
+    padding: 12px;
+}
+.heading{
+    height: 100vh;
+    display: flex;
+    align-items: center ;
+    justify-content: center;
+    color: white;
+    
+    background-image: url(./backgrounf\ imag.jpg);
+    background-size: cover;
+    background-size: 50%;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    margin-bottom: 20px;
+}
+
+h1, p{
+    margin-bottom: 80px;
+    text-align: center;
+    font-family:Arial, Helvetica, sans-serif;
+    
+}
+
+
+
+
+
+
+
+
+
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.card{
+    
+    padding: 1px;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    width: 29%;
+    height: 700%;
+     object-fit: scale-down;
+    border: solid 1px black;
+    border-radius: 10px;
+}
+.hero{
+      display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.card img{
+    margin-bottom: 50px;
+    border-bottom:solid aqua 1px;
+}
+
+.card2{
+    /* border: solid black 10px; */
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+.feedback{
+    height:35vh;
+    width: 25%;    
+    display: flex;
+    align-items: center;
+    border: solid gray 1px;
+    border-radius: 10px;
+}
+
+ textarea{
+    border: solid black 1px;
+      width:100%;
+      height:80px;
+      margin-top:10px;
+      resize:none;
+    }
+    .one{
+        background-color: gray;
+        color: black;
+      margin-top:10px;
+      padding:6px 15px;
+      border-radius:15px;
+      border:1px solid #999;
+      cursor:pointer;
+    }
+   .one:hover{
+        font-size: larger;
+        background-color: rgb(39, 37, 37);
+        color: white;
+        
+    }
+
+span{
+    color: rgb(35, 137, 221);
+    font-size: xx-large;
+}
+    .textarea{
+        text-align: center;
+        padding: 10px;
+        width: 200px;
+        border: solid black 2px;
+        border-radius: 20px;
+    }
+    .Reviews, button {
+        margin: 10px;
+        display: flex;
+        flex-direction:column;
+        align-items: center;
+    } 
+   .but{
+    padding: 5px;
+    background-color: whitesmoke;
+    border-radius: 20px;
+   }
+   .but:hover{
+    background-color: black;
+    color: aliceblue;
+    padding: 6px;
+   }
+   
+  
+
+.banner {
+  text-align: center;
+  padding: 70px 20px;
+  color: white;
+  background: radial-gradient(circle, #2a1a1a, #000);
+}
+
+.banner h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.banner p {
+  color: #ccc;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.banner button {
+  padding: 10px 30px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+   .banner {
+  text-align: center;
+  padding: 60px 20px;
+  background: radial-gradient(circle, #2b2b2b, #000);
+}
+
+.banner h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.banner p {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.banner button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px 20px;
+  background: #222;
+  flex-wrap: wrap;
+}
+
+.footer-box {
+  width: 250px;
+  margin: 10px;
+}
+
+.footer-box h3 {
+  margin-bottom: 10px;
+}
+
+.footer-box p, 
+.footer-box a {
+  color: #bbb;
+  font-size: 14px;
+  display: block;
+  margin: 5px 0;
+  text-decoration: none;
+}
+
+/* Newsletter */
+.newsletter {
+  display: flex;
+  margin-top: 10px;
+}
+
+.newsletter input {
+  padding: 8px;
+  border: none;
+  width: 150px;
+}
+
+.newsletter button {
+  padding: 8px 12px;
+  border: none;
+  background: #444;
+  color: white;
+  cursor: pointer;
+}
+
+/* Copyright */
+.copyright {
+  text-align: center;
+  background: #1a1a1a;
+  padding: 10px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+
+
+
+
+
